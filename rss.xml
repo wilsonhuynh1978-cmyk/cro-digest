@@ -23,6 +23,16 @@
   <itunes:type>episodic</itunes:type>
 
   <item>
+    <title>Vital Signs: The 20-Year Bottleneck</title>
+    <description>The most promising longevity drug of the decade took over twenty years to reach approval — so what does that say about every protocol you're running this morning? This week's biggest longevity content isn't a protocol at all: Attia's drug-development deep dive explains that the gap between a lab finding and an approved therapy is 15-20 years of capital, patents, and regulatory uncertainty — which means most 'longevity interventions' listeners can actually act on are the cheap, unapproved ones (focus neurochemistry, screening literacy, fasting) precisely because the real drugs are still stuck in the pipeline.</description>
+    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261130-the-20-year-bottleneck.mp3" length="33371159" type="audio/mpeg"/>
+    <guid isPermaLink="false">cro-digest-vital-signs-20261130_201621</guid>
+    <pubDate>Mon, 30 Nov 2026 22:14:38 +0000</pubDate>
+    <itunes:duration>00:34:45</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
+  <item>
     <title>The Four-Head Agent and the Gloomy Oracle</title>
     <description>Your AI agent isn't one program—it's four workloads with four different failure modes, and most engineers can't name even one. Operational truth lies in separating static facts (how an agent actually runs) from learned behaviors (sycophancy, fine-tuning side effects); companies that hype 'deployed agents' ignore the four-plane architecture and the risks of modifying weights, while model makers focus on shaping personality instead of system reliability. Synthesized from IBM Technology.</description>
     <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261128-the-four-head-agent-and-the-gloomy-oracle.mp3" length="32978277" type="audio/mpeg"/>
