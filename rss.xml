@@ -23,6 +23,16 @@
   <itunes:type>episodic</itunes:type>
 
   <item>
+    <title>Build method v1: keeping a person in the copilot seat</title>
+    <description>Agents are good at today's task and bad at the long run. This episode is an audio explainer for build-method, a small public workflow for building with Claude Code agents without vibe coding. No code is read aloud, just the ideas, the reasons, and a few comparisons to hold on to. The repo: https://github.com/wilsonhuynh1978-cmyk/build-method . Both voices are AI generated. The builder's voice is a clone of his own, made with his consent.</description>
+    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261211-build-method-v1-keeping-a-person-in-the-copilot-seat.mp3" length="13883100" type="audio/mpeg"/>
+    <guid isPermaLink="false">cro-digest-build-method-v1-explainer</guid>
+    <pubDate>Fri, 11 Dec 2026 09:39:01 +0000</pubDate>
+    <itunes:duration>00:14:27</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
+  <item>
     <title>Science: The Tension at the Heart of Discovery</title>
     <description>The universe is accelerating, and the two best measurements of how fast disagree—that's not a bug, it's how science actually works. Scientific progress is driven by resolving measurement tensions: the Hubble tension (67 vs 73) in cosmology and the body's rejection of transplanted organs both show that discrepancies and failures are not dead ends but the precise friction that forces new models and techniques. Synthesized from DOAC, JRE, StarTalk.</description>
     <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261209-the-tension-at-the-heart-of-discovery.mp3" length="28161297" type="audio/mpeg"/>
