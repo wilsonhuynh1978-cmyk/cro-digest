@@ -23,6 +23,16 @@
   <itunes:type>episodic</itunes:type>
 
   <item>
+    <title>Vital Signs: The Cycling Hypothesis Crashes</title>
+    <description>The first human trial of weekly rapamycin plus exercise found that the drug may have actually blunted the benefits of training—and the same week, the doctor who popularized these protocols announced he'd stopped taking both metformin and rapamycin. The two flagship longevity drugs just got downgraded by the same evidence: Attia's public reversal on metformin and rapamycin, paired with the first RCT showing weekly rapamycin may blunt exercise gains, means the 'mTOR cycling' biohacking protocol now has negative human data—and the burden of proof has shifted for healthy adults.</description>
+    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261221-the-cycling-hypothesis-crashes.mp3" length="33077751" type="audio/mpeg"/>
+    <guid isPermaLink="false">cro-digest-vital-signs-20261221_201634</guid>
+    <pubDate>Tue, 22 Dec 2026 12:25:06 +0000</pubDate>
+    <itunes:duration>00:34:27</itunes:duration>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+
+  <item>
     <title>Build method v1: keeping a person in the copilot seat</title>
     <description>Agents are good at today's task and bad at the long run. This episode is an audio explainer for build-method, a small public workflow for building with Claude Code agents without vibe coding. No code is read aloud, just the ideas, the reasons, and a few comparisons to hold on to. The repo: https://github.com/wilsonhuynh1978-cmyk/build-method . Both voices are AI generated. The builder's voice is a clone of his own, made with his consent.</description>
     <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261211-build-method-v1-keeping-a-person-in-the-copilot-seat.mp3" length="13883100" type="audio/mpeg"/>
