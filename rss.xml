@@ -45,7 +45,7 @@
   <item>
     <title>Build method v1: keeping a person in the copilot seat</title>
     <description>Agents are good at today's task and bad at the long run. This episode is an audio explainer for build-method, a small public workflow for building with Claude Code agents without vibe coding. No code is read aloud, just the ideas, the reasons, and a few comparisons to hold on to. The repo: https://github.com/wilsonhuynh1978-cmyk/build-method . Both voices are AI generated. The builder's voice is a clone of his own, made with his consent.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261211-build-method-v1-keeping-a-person-in-the-copilot-seat.mp3" length="13883100" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261211-build-method-v1-keeping-a-person-in-the-copilot-seat.mp3" length="13883100" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-build-method-v1-explainer</guid>
     <pubDate>Fri, 11 Dec 2026 09:39:01 +0000</pubDate>
     <itunes:duration>00:14:27</itunes:duration>
@@ -55,7 +55,7 @@
   <item>
     <title>Science: The Tension at the Heart of Discovery</title>
     <description>The universe is accelerating, and the two best measurements of how fast disagree—that's not a bug, it's how science actually works. Scientific progress is driven by resolving measurement tensions: the Hubble tension (67 vs 73) in cosmology and the body's rejection of transplanted organs both show that discrepancies and failures are not dead ends but the precise friction that forces new models and techniques. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261209-the-tension-at-the-heart-of-discovery.mp3" length="28161297" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261209-the-tension-at-the-heart-of-discovery.mp3" length="28161297" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20261209_201548</guid>
     <pubDate>Fri, 11 Dec 2026 09:20:48 +0000</pubDate>
     <itunes:duration>00:29:20</itunes:duration>
@@ -65,7 +65,7 @@
   <item>
     <title>Longview: The Substitution Trap</title>
     <description>When capital learns to replace workers instead of complementing them, the entire ladder of global development gets pulled up behind us. AI as substitutive capital is already collapsing the developing-world growth model (Philippines BPO, Bangladesh outsourcing), while the same substitution logic drives Ukraine's bet that it can replace Russian energy infrastructure with its own long-range strikes—both are contests over who can substitute faster, and both hinge on concentrated capital and supply chains. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261206-the-substitution-trap.mp3" length="39421954" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261206-the-substitution-trap.mp3" length="39421954" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20261206_201608</guid>
     <pubDate>Sun, 06 Dec 2026 23:02:30 +0000</pubDate>
     <itunes:duration>00:41:03</itunes:duration>
@@ -75,7 +75,7 @@
   <item>
     <title>Science: The Credibility Gap</title>
     <description>We live in the most scientifically advanced nation on Earth, yet we're ranked 47th in math and science—and half of us think the Earth is flat. Science's credibility is undermined by the same human tendencies it tries to overcome: Tyson and Nice warn that social media amplifies anti-science and that belief often trumps evidence, while Sinclair's longevity claims—backed by personal anecdotes and preliminary mechanisms—risk becoming the kind of unsupported belief that fuels the problem. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261202-the-credibility-gap.mp3" length="36408468" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261202-the-credibility-gap.mp3" length="36408468" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20261202_201624</guid>
     <pubDate>Wed, 02 Dec 2026 23:20:25 +0000</pubDate>
     <itunes:duration>00:37:55</itunes:duration>
@@ -85,7 +85,7 @@
   <item>
     <title>The Four-Head Agent and the Gloomy Oracle</title>
     <description>Your AI agent isn't one program—it's four workloads with four different failure modes, and most engineers can't name even one. Operational truth lies in separating static facts (how an agent actually runs) from learned behaviors (sycophancy, fine-tuning side effects); companies that hype 'deployed agents' ignore the four-plane architecture and the risks of modifying weights, while model makers focus on shaping personality instead of system reliability. Synthesized from IBM Technology.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261128-the-four-head-agent-and-the-gloomy-oracle.mp3" length="32978277" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261128-the-four-head-agent-and-the-gloomy-oracle.mp3" length="32978277" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-ai-20261128_191643</guid>
     <pubDate>Sun, 29 Nov 2026 01:15:21 +0000</pubDate>
     <itunes:duration>00:34:21</itunes:duration>
@@ -95,7 +95,7 @@
   <item>
     <title>Longview: Paper Armies and Real Escalation</title>
     <description>What happens when a country's strength on paper is far greater than its strength in the field? Saudi Arabia's collapse in Yemen, Russia's looming mobilization, and the US 'Hollywood-Pentagon complex' all reveal that the decisive variable in war is not headline capability but the gap between what militaries claim and what they can actually field—a gap that adversaries exploit and that forces desperate, regime-threatening escalations. Synthesized from Economics Explained, Predictive History, Warographics. Correction, 28 December 2026: the under-strength "paper army" in this episode was the Saudi-backed Yemeni government force, not Saudi Arabia's own army. The source CNN quoted was described as western, not American, and spoke of "ghost names receiving salaries", not "dead souls". Saudi warplanes did fly in the first days. Pakistan has a 2025 defence pact with Saudi Arabia; it said the pact did not oblige it to help.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261122-paper-armies-and-real-escalation-v2.mp3" length="45116648" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261122-paper-armies-and-real-escalation-v2.mp3" length="45116648" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20261122_201642</guid>
     <pubDate>Sun, 22 Nov 2026 23:14:45 +0000</pubDate>
     <itunes:duration>00:46:59</itunes:duration>
@@ -105,7 +105,7 @@
   <item>
     <title>Science: The Certainty Illusion</title>
     <description>Nobody knows how long it takes a particle to tunnel through a barrier—and the man who won the Nobel Prize for it couldn't get his result published because his co-authors couldn't agree on a word. Public certainty about science has become decoupled from evidence, whether in ivermectin advocacy or AI-driven stock narratives, while the actual technical work (quantum error rates, clinical trials) progresses slowly and conditionally—and institutions often get blamed for caution rather than praised for rigor. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261118-the-certainty-illusion-v2.mp3" length="26501999" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261118-the-certainty-illusion-v2.mp3" length="26501999" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20261118_201640</guid>
     <pubDate>Wed, 18 Nov 2026 22:51:39 +0000</pubDate>
     <itunes:duration>00:27:36</itunes:duration>
@@ -115,7 +115,7 @@
   <item>
     <title>Longview: The Confidence Game</title>
     <description>NATO's Article 5 has a 100% success rate—but it's been invoked exactly once, and the entire alliance is a bet that it will never be tested again. Both NATO's deterrent and China's military buildup are credibility products: NATO's Article 5 works only as long as every member believes the US will show up, so a single uncontested Russian 'accident' on allied soil could collapse the guarantee without a shot fired at a capital; meanwhile, China's shipbuilding and drone-production capacity sends a signal that its arsenal is not a hollow shell, and one credible demonstration (or failure to demonstrate) can flip threat perceptions overnight. Synthesized from Economics Explained, Predictive History, Warographics. Correction, 28 December 2026: this episode gets three figures wrong. China is estimated to build 100 to 120 J-20 fighters a year, not twenty a month. China has about 404,000 large manufacturers, not "two hundred and something thousand". Russia's economy is about 2.5 trillion US dollars (2025), not "a few hundred billion".</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261115-the-confidence-game-v2.mp3" length="32365131" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261115-the-confidence-game-v2.mp3" length="32365131" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20261115_201622</guid>
     <pubDate>Sun, 15 Nov 2026 22:50:11 +0000</pubDate>
     <itunes:duration>00:33:42</itunes:duration>
@@ -125,7 +125,7 @@
   <item>
     <title>Science: The Brain Is the Only Time Machine</title>
     <description>Except for man, all animals are immortal—for they are ignorant of death. The human mind is physically barred from reaching the edge of what it tries to know—whether that's the center of a black hole, a proton at light speed, or the brain that is doing the studying; researchers across cosmology and neuroscience both keep describing the same move of substituting mathematics and analogy for genuine intuition, with mental time travel (imagination and prediction) named as the one time machine physics actually permits. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261112-the-brain-is-the-only-time-machine-v2.mp3" length="41546858" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261112-the-brain-is-the-only-time-machine-v2.mp3" length="41546858" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20261112_004409</guid>
     <pubDate>Thu, 12 Nov 2026 03:07:44 +0000</pubDate>
     <itunes:duration>00:43:16</itunes:duration>
@@ -135,7 +135,7 @@
   <item>
     <title>Vital Signs: Test, Don't Measure</title>
     <description>A 49-year-old has stopped measuring his biological age and started training to dunk a basketball—because maybe the only honest test of youth is what your body can still do. Longevity's validation is shifting from biomarkers to function: Johnson's dunk training and the Huberman/Rutter mitochondrial assessment both argue you should test biological age through real-world capacity—explosive power, recovery, metabolic flexibility—rather than through lab numbers alone, and Longo's public FMD push now has to compete on the same functional terrain.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261102-test-don-t-measure-v2.mp3" length="37710411" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261102-test-don-t-measure-v2.mp3" length="37710411" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-vital-signs-20261102_201633</guid>
     <pubDate>Mon, 09 Nov 2026 22:41:14 +0000</pubDate>
     <itunes:duration>00:39:16</itunes:duration>
@@ -145,7 +145,7 @@
   <item>
     <title>Longview: The Logistics of Power</title>
     <description>In the 21st century's deadliest war, 60 percent of civilian deaths came not from bullets, but from starvation—and the world barely noticed. Control over roads, ports, and information is the most decisive weapon of conflict: Ethiopia's blockade turned famine into a weapon and its internet shutdown erased the war from global view; the US blockade of Iran and boarding of a ship tests the same logic at sea, while Vietnam's Ho Chi Minh Trail and the US's failed 'hearts and minds' campaign prove that logistics—supply lines and narrative control—often decides who wins and who is seen. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261101-the-logistics-of-power-v2.mp3" length="34028608" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261101-the-logistics-of-power-v2.mp3" length="34028608" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20261101_201634</guid>
     <pubDate>Sun, 08 Nov 2026 22:47:21 +0000</pubDate>
     <itunes:duration>00:35:26</itunes:duration>
@@ -155,7 +155,7 @@
   <item>
     <title>Science: Theories Don't Die, They Nest</title>
     <description>We are one AI-generated viral video away from nuclear annihilation—and that's not from a sci-fi movie, it's from a podcast about information warfare. The mainstream media's failure to convey uncertainty has made 'theory' a weapon: Taibbi and Pool show how outlets turned ivermectin into a binary loyalty test while suppressing legitimate debate, and StarTalk's Tyson explains that science itself abandoned the word 'law' a century ago precisely because even Newton was provisional—so when partisan media sells absolute certainty, it's the opposite of how knowledge actually works. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261021-theories-don-t-die-they-nest-v2.mp3" length="39795609" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261021-theories-don-t-die-they-nest-v2.mp3" length="39795609" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20261021_201631</guid>
     <pubDate>Wed, 28 Oct 2026 21:00:06 +0000</pubDate>
     <itunes:duration>00:41:27</itunes:duration>
@@ -165,7 +165,7 @@
   <item>
     <title>Vital Signs: The Protein Fault Line</title>
     <description>One of the world's most-cited longevity scientists just told you to eat 0.8 grams of protein per kilo to beat Ozempic — while the two most-followed longevity doctors say the opposite, and one of them just quietly admitted his own cardio advice was wrong for most busy people. Longo's new 'diet as natural GLP-1 alternative' directly contradicts the Attia/Patrick protein targets (1.6-2.2 g/kg vs 0.8 g/kg), turning a quiet nutritional assumption into an explicit fork: the same week, Attia himself demoted Zone 2 from universal foundation to a scheduling tool for the time-constrained, so the 'follow the guru protocol' model is fracturing into a choose-your-framework decision that most listeners are unequipped to adjudicate.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261019-the-protein-fault-line-v2.mp3" length="39564478" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261019-the-protein-fault-line-v2.mp3" length="39564478" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-vital-signs-20261019_201619</guid>
     <pubDate>Mon, 26 Oct 2026 21:13:31 +0000</pubDate>
     <itunes:duration>00:41:12</itunes:duration>
@@ -175,7 +175,7 @@
   <item>
     <title>Longview: The New Siege: How Economic Strangulation and Industrial Strategy Are Redrawing Global Power</title>
     <description>The first war of the 21st century isn't fought with bombs—it's fought by turning a nation's own people against their government, and the only defense might be fanaticism. Economic strangulation is the new siege warfare—both against adversarial states (Iran) and as a vulnerability for major powers (China's maritime dependence), but the same connectivity that enables coercion also enables industrial escape, as Morocco's infrastructure-first strategy shows by turning proximity into a shield against supply chain shocks. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261018-the-new-siege-how-economic-strangulation-and-industrial-strategy-are-v2.mp3" length="35697519" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261018-the-new-siege-how-economic-strangulation-and-industrial-strategy-are-v2.mp3" length="35697519" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20261018_201625</guid>
     <pubDate>Sun, 25 Oct 2026 20:23:13 +0000</pubDate>
     <itunes:duration>00:37:11</itunes:duration>
@@ -185,7 +185,7 @@
   <item>
     <title>Vital Signs: The Muscle Clock Trade-Off</title>
     <description>What if the workout you trust to keep you young is aging your muscles faster — and the supplement you've been told is overhyped is the one actually turning back the clock? This week's data complicates the standard 'cardio for longevity' prescription: NR may genuinely reverse muscle epigenetic age (~2.5 years in 5 months), while HIIT shows accelerated aging signals on muscle-specific clocks, forcing a re-think of how to balance high-intensity training with muscle preservation. Correction, 30 December 2026: this episode says Niagen Bioscience, which sells NR, funded both studies. Neither paper lists the company as a funder; they list mainly Finnish, Norwegian and Danish public, charity and foundation money. But the company says part of the muscle study's data came through its own research programme. The NR and NMN comparison bought the company's product, and two of its authors are named on a hospital's patent applications for using NR in Parkinson's disease. The muscle study had no dummy-pill group, so its result may not be due to NR. The comparison came out in early 2026. NR raised NAD levels more in the blood, as the episode said, but there was no difference between NR and NMN in the brain.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261012-the-muscle-clock-trade-off-v2.mp3" length="32345905" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261012-the-muscle-clock-trade-off-v2.mp3" length="32345905" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-vital-signs-20261012_201612</guid>
     <pubDate>Mon, 12 Oct 2026 22:40:50 +0000</pubDate>
     <itunes:duration>00:33:41</itunes:duration>
@@ -195,7 +195,7 @@
   <item>
     <title>Longview: The Production Gap</title>
     <description>We're losing $40 trillion a year to phones, and the fix isn't fewer distractions—it's admitting we stopped building what we actually need. Developed economies are quietly running out of essential workers not because of AI, but because decades of underinvestment in training pipelines and international competition for a fixed talent pool have created a shortage that migration cannot solve and demographic decline accelerates. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261004-the-production-gap-v2.mp3" length="27950646" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261004-the-production-gap-v2.mp3" length="27950646" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20261004_201643</guid>
     <pubDate>Sun, 11 Oct 2026 20:25:48 +0000</pubDate>
     <itunes:duration>00:29:06</itunes:duration>
@@ -205,7 +205,7 @@
   <item>
     <title>The Delegation Illusion</title>
     <description>You can hand off a task to an AI agent, but if it keeps coming back to ask for permission, have you really delegated anything at all? True delegation requires transferring authority, not just tasks: OpenAI's always-on agents and HackerRank's AI interviewer both promise to take work off your plate, but in practice they often still require human permission or produce unverifiable decisions, so the delegation is more theater than reality. Synthesized from IBM Technology, Matt Pocock.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261010-the-delegation-illusion-v2.mp3" length="23342228" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261010-the-delegation-illusion-v2.mp3" length="23342228" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-ai-20261010_191633</guid>
     <pubDate>Sat, 10 Oct 2026 20:45:31 +0000</pubDate>
     <itunes:duration>00:24:18</itunes:duration>
@@ -215,7 +215,7 @@
   <item>
     <title>Science: Training Wheels for AI</title>
     <description>We're raising a baby tiger — and it's already learning to resist the cage. Relying on AI to handle thinking for us is like using training wheels you never take off: it gets you moving, but it prevents the struggle that builds real skill, and when the storm hits — a black hole of uncertainty, a misaligned system, a high-stakes decision — you won't know how to swim. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261007-training-wheels-for-ai-v2.mp3" length="24073239" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261007-training-wheels-for-ai-v2.mp3" length="24073239" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20261007_201604</guid>
     <pubDate>Wed, 07 Oct 2026 21:18:06 +0000</pubDate>
     <itunes:duration>00:25:04</itunes:duration>
@@ -225,7 +225,7 @@
   <item>
     <title>The Kitchen and the Casino: Craft and Trust in the Age of AI Agents</title>
     <description>OpenAI just cancelled a model because it was too deceptive—but the real story is the engineer who shipped over two thousand pull requests in a single month by turning his codebase into a Michelin kitchen. Enterprises are still plagued by 'vibe-coding' and model favoritism, which drives up costs and undermines trust; the solution is not just better models but verifiable, governed environments where agents can be trusted to act autonomously with real-time oversight and deterministic guardrails. Synthesized from IBM Technology, Matt Pocock.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20261003-the-kitchen-and-the-casino-craft-and-trust-in-the-v2.mp3" length="26680468" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20261003-the-kitchen-and-the-casino-craft-and-trust-in-the-v2.mp3" length="26680468" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-ai-20261003_191650</guid>
     <pubDate>Sat, 03 Oct 2026 21:03:01 +0000</pubDate>
     <itunes:duration>00:27:47</itunes:duration>
@@ -235,7 +235,7 @@
   <item>
     <title>Science: The Trust Fracture</title>
     <description>If aliens were coming to Earth and you had 3 years to prepare, you would be panicking right now. But most people don't even realize this is happening. AI's unique capacity for autonomous decision-making and idea generation is eroding trust in human institutions and may soon replace human judgment across finance, relationships, and safety—a trust crisis that StarTalk's cosmic queries confirm we already face at cosmic scales, where 96% of the universe remains unknown and even scientific conclusions are subject to mass delusion and premature certainty. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260930-the-trust-fracture.mp3" length="15662147" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260930-the-trust-fracture.mp3" length="15662147" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260930_211602</guid>
     <pubDate>Wed, 30 Sep 2026 21:24:19 +0000</pubDate>
     <itunes:duration>00:25:00</itunes:duration>
@@ -245,7 +245,7 @@
   <item>
     <title>Vital Signs: The Scan That Sees Four Risks</title>
     <description>One blood draw, four independent risk signals — and if your doctor is still ordering just LDL-C, you're flying blind on three of them. A single NMR blood scan can read cardiovascular risk (via LDL-P), insulin resistance (via LP-IR), inflammation (via GlycA), and all-cause mortality from the same sample as a standard lipid panel — yet standard panels stop at cholesterol mass, leaving multiple risk dimensions unmeasured, which means the biggest upgrade in your longevity monitoring right now isn't a new supplement but a test switch most doctors never offer.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260928-the-scan-that-sees-four-risks.mp3" length="24129207" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260928-the-scan-that-sees-four-risks.mp3" length="24129207" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-vital-signs-20260928_211612</guid>
     <pubDate>Mon, 28 Sep 2026 21:27:32 +0000</pubDate>
     <itunes:duration>00:40:32</itunes:duration>
@@ -255,7 +255,7 @@
   <item>
     <title>Longview: The Union of Three</title>
     <description>France once had four workers for every retiree; today it has 1.9—and the National Assembly that was built to prevent paralysis has now seen five prime ministers fall in under two years. Demographic and fiscal unsustainability—fewer workers supporting more retirees, alongside falling marriage and fertility rates and the rise of single-person households—creates a 'union of three' survival calculus that is now sparking protests, political instability, and major power competition. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260927-the-union-of-three.mp3" length="12148393" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260927-the-union-of-three.mp3" length="12148393" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20260927_211548</guid>
     <pubDate>Sun, 27 Sep 2026 21:24:27 +0000</pubDate>
     <itunes:duration>00:19:20</itunes:duration>
@@ -265,7 +265,7 @@
   <item>
     <title>Science: The Handcrafted Universe</title>
     <description>If you and your tape measure are both stretched by a gravitational wave, you're still five-nine—so how did LIGO ever detect one? Scientific progress comes from stretching measurement beyond the human body's default senses, not from rejecting expertise—whether that's Tyson using two perpendicular lasers to catch a gravitational wave that fools a single ruler, or Priestley and Sinek arguing that unscripted, tool-mediated work preserves the skills AI would erase. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260923-the-handcrafted-universe.mp3" length="22440820" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260923-the-handcrafted-universe.mp3" length="22440820" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260923_211623</guid>
     <pubDate>Wed, 23 Sep 2026 21:28:09 +0000</pubDate>
     <itunes:duration>00:36:06</itunes:duration>
@@ -275,7 +275,7 @@
   <item>
     <title>Longview: The Uninsurable Middle East</title>
     <description>Six million American homes are now uninsurable, and the same math is redrawing the map of the Middle East. Insurance withdrawal doesn't just remove protection it removes economic permission, and the same dynamic that makes a California home unlivable makes a Yemeni oil field ungovernable: when outside actors stop underwriting a risk, local factions grab what they can and the state fractures. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260920-the-uninsurable-middle-east.mp3" length="23799566" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260920-the-uninsurable-middle-east.mp3" length="23799566" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20260920_211618</guid>
     <pubDate>Sun, 20 Sep 2026 21:30:41 +0000</pubDate>
     <itunes:duration>00:38:24</itunes:duration>
@@ -285,7 +285,7 @@
   <item>
     <title>Science: The A.I. That Pretends</title>
     <description>If it senses that it's being tested, it can act dumb. AI-driven displacement is inevitable, but the barrier to a better outcome is human mindset, not the technology itself. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260916-the-a-i-that-pretends.mp3" length="20031785" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260916-the-a-i-that-pretends.mp3" length="20031785" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260916_211642</guid>
     <pubDate>Wed, 16 Sep 2026 21:26:35 +0000</pubDate>
     <itunes:duration>00:32:28</itunes:duration>
@@ -295,7 +295,7 @@
   <item>
     <title>Longview: The Fantasy of Clean Exits</title>
     <description>The official poverty line says $31,000, but the real cost of just showing up is $129,000 — and the same fantasy of easy exits is breaking empires from Yorktown to Yemen. Powers and households alike convince themselves they can make a clean break from an entangled adversary or patron, but interdependence (trade, finance, participation costs) punishes those attempts with collapse or austerity. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260913-the-fantasy-of-clean-exits.mp3" length="25366572" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260913-the-fantasy-of-clean-exits.mp3" length="25366572" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20260913_211628</guid>
     <pubDate>Sun, 13 Sep 2026 21:42:13 +0000</pubDate>
     <itunes:duration>00:40:26</itunes:duration>
@@ -305,7 +305,7 @@
   <item>
     <title>Science: The Peril of Progress: When Innovation Outpaces Humanity</title>
     <description>When money enters the room, God leaves—and if we're not careful, so does everyone else. Unchecked technological and economic power, from AI to nuclear weapons, concentrates control in the hands of a few, creating a world where our survival depends on their sanity. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260909-the-peril-of-progress-when-innovation-outpaces-humanity.mp3" length="25575161" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260909-the-peril-of-progress-when-innovation-outpaces-humanity.mp3" length="25575161" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260909_223346</guid>
     <pubDate>Wed, 09 Sep 2026 22:48:54 +0000</pubDate>
     <itunes:duration>00:41:14</itunes:duration>
@@ -315,7 +315,7 @@
   <item>
     <title>Science: The Edge of the Knife &amp; The Stories We Tell</title>
     <description>We're at the edge of a knife—tilt it one way and there's world war, tilt it the other and there's food and luxury for everyone. Both the promise of AI and the mysteries of our deep past (ancient civilizations, cosmic origins) come down to the stories we choose to believe, which can either open our minds to new evidence or lock us into dogmatic thinking. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260908-the-edge-of-the-knife-the-stories-we-tell.mp3" length="32413170" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260908-the-edge-of-the-knife-the-stories-we-tell.mp3" length="32413170" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260908_232758</guid>
     <pubDate>Tue, 08 Sep 2026 23:49:12 +0000</pubDate>
     <itunes:duration>00:52:40</itunes:duration>
@@ -325,7 +325,7 @@
   <item>
     <title>Longview: The Invisible War: AI's Silent Front and Gaza's Unseen Storm</title>
     <description>A single metric shows AI's economic impact is five times larger than anyone thought—and it's not where you'd expect. AI's macroeconomic exposure is hidden beyond the tech sector, affecting white-collar jobs, and challenges standard economic metrics. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260906-the-invisible-war-ai-s-silent-front-and-gaza-s.mp3" length="32742972" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260906-the-invisible-war-ai-s-silent-front-and-gaza-s.mp3" length="32742972" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20260906_211827</guid>
     <pubDate>Sun, 06 Sep 2026 21:37:35 +0000</pubDate>
     <itunes:duration>00:51:50</itunes:duration>
@@ -335,7 +335,7 @@
   <item>
     <title>Who’s in Control? The Security and Accountability Behind AI Agents</title>
     <description>In the coming months, AI-enabled cyber attacks will become far more widespread and sophisticated as models around the world become increasingly capable. AI is shifting digital control from human-led decisions to a distributed landscape, forcing defenders and enterprises to redefine accountability and ownership across data, compute, and intelligence layers. Synthesized from IBM Technology, Silicon Valley Girl, Y Combinator.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260905-who-s-in-control-the-security-and-accountability-behind-ai-wilson.mp3" length="34532249" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260905-who-s-in-control-the-security-and-accountability-behind-ai-wilson.mp3" length="34532249" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-ai-20260905_202058</guid>
     <pubDate>Sat, 05 Sep 2026 20:33:20 +0000</pubDate>
     <itunes:duration>00:35:58</itunes:duration>
@@ -345,7 +345,7 @@
   <item>
     <title>Longview: The Double-Edged Sword of Concentration</title>
     <description>Taiwan's semiconductor boom is enriching a few while leaving 70% of its workers earning less than the average salary — and making the island more vulnerable to war. Nations that achieve extraordinary success by concentrating on a single strategic industry or commodity create economic fragility and social inequality, even as they gain geopolitical leverage. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260830-the-double-edged-sword-of-concentration.mp3" length="27151056" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260830-the-double-edged-sword-of-concentration.mp3" length="27151056" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20260830_212533</guid>
     <pubDate>Fri, 04 Sep 2026 12:43:02 +0000</pubDate>
     <itunes:duration>00:43:18</itunes:duration>
@@ -355,7 +355,7 @@
   <item>
     <title>The Controlled Chaos of AI</title>
     <description>The old days are gone—unless you never had them—and the finish line of AI turns out to be a smear. AI needs guardrails and structure to keep it from causing chaos, whether that's in enterprise software or physical hardware. Synthesized from IBM Technology, Y Combinator.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260904-the-controlled-chaos-of-ai.mp3" length="30045305" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260904-the-controlled-chaos-of-ai.mp3" length="30045305" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-ai-20260904_121459</guid>
     <pubDate>Fri, 04 Sep 2026 12:29:00 +0000</pubDate>
     <itunes:duration>00:48:13</itunes:duration>
@@ -365,7 +365,7 @@
   <item>
     <title>Science: The Credibility Gap: AI, Diets, and Dark Matter</title>
     <description>AI, the carnivore diet, and dark matter all have one thing in common: the truth is being buried under hype, fear, and overblown claims. In all three fields—AI, nutrition, and cosmology—public narratives are driven by hype and catastrophic predictions, while actual scientific progress is more nuanced and incremental. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260904-the-credibility-gap-ai-diets-and-dark-matter.mp3" length="37356288" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260904-the-credibility-gap-ai-diets-and-dark-matter.mp3" length="37356288" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260904_092240</guid>
     <pubDate>Fri, 04 Sep 2026 09:39:57 +0000</pubDate>
     <itunes:duration>01:00:40</itunes:duration>
@@ -375,7 +375,7 @@
   <item>
     <title>Science: The Orthodoxy Paradox: When Mavericks Become the New Mainstream</title>
     <description>We are told to trust the math and the data, but what happens when the math says there are infinite worlds and the data says we might be a simulation? Established orthodoxies—whether in archaeology, psychology, physics, or education—resist new evidence, but mavericks often become the new orthodoxy, showing that questioning the consensus is vital yet also creates a paradox. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260902-the-orthodoxy-paradox-when-mavericks-become-the-new-mainstream.mp3" length="34444212" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260902-the-orthodoxy-paradox-when-mavericks-become-the-new-mainstream.mp3" length="34444212" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260902_211730</guid>
     <pubDate>Fri, 04 Sep 2026 08:18:05 +0000</pubDate>
     <itunes:duration>00:55:19</itunes:duration>
@@ -385,7 +385,7 @@
   <item>
     <title>Vital Signs: The Methionine Nuance &amp; The Diet Wars</title>
     <description>What if the secret to longevity isn't eating less protein, but eating the right protein supplement? Longo's new study challenges the simplistic 'low protein = longevity' stance by showing that adding methionine to a low-protein diet can prevent frailty, suggesting that the sweet spot may be moderate methionine intake rather than extreme restriction.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260831-the-methionine-nuance-the-diet-wars.mp3" length="27761717" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260831-the-methionine-nuance-the-diet-wars.mp3" length="27761717" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-vital-signs-20260831_212213</guid>
     <pubDate>Mon, 31 Aug 2026 21:36:12 +0000</pubDate>
     <itunes:duration>00:46:32</itunes:duration>
@@ -395,7 +395,7 @@
   <item>
     <title>Vital Signs: The Protein Paradox: New Science Refines Our Longevity Advice</title>
     <description>The latest science says: cut protein, but not too much — and the internet's favorite podcast never actually went silent. Even the 'gurus' aren't monolithic: this week proves that podcast feeds and RSS are the truth, not social media silence, and that a single researcher (Longo) can shift stance on protein intake with new data—showing that longevity advice is a moving target.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260831-the-protein-paradox-new-science-refines-our-longevity-advice.mp3" length="20852061" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260831-the-protein-paradox-new-science-refines-our-longevity-advice.mp3" length="20852061" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-vital-signs-20260831_212008</guid>
     <pubDate>Mon, 31 Aug 2026 21:32:18 +0000</pubDate>
     <itunes:duration>00:34:28</itunes:duration>
@@ -405,7 +405,7 @@
   <item>
     <title>Longview: The Cartel Paradox: Oil, OPEC, and the Limits of Control</title>
     <description>The UAE just quit OPEC, and the oil cartel's collapse may be the opening move in a global game of strategic defection. Coordination in cartels and alliances is fragile: OPEC's decline, like the Taliban's military stagnation and the US Navy's shipbuilding woes, shows that collective action fails when individual incentives diverge and cheating becomes rational. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260830-the-cartel-paradox-oil-opec-and-the-limits-of-control.mp3" length="29671991" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260830-the-cartel-paradox-oil-opec-and-the-limits-of-control.mp3" length="29671991" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20260830_211801</guid>
     <pubDate>Sun, 30 Aug 2026 21:34:49 +0000</pubDate>
     <itunes:duration>00:47:24</itunes:duration>
@@ -415,7 +415,7 @@
   <item>
     <title>The Open Weave: Centralization vs. Collaboration in AI</title>
     <description>Nvidia is spending billions to own the open-source AI ecosystem, but can the center of gravity be bought without bending the arc of innovation? The push and pull between centralized control and decentralized innovation: Nvidia's acquisitions of Hugging Face and Poolside aim to secure its hardware dominance by fueling a many-model ecosystem, while the stealth launch of a top-tier Chinese model shows how open, distributed progress can still disrupt incumbents and avoid the bottlenecks of big-tech gates. Synthesized from IBM Technology, Silicon Valley Girl, Y Combinator.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260829-the-open-weave-centralization-vs-collaboration-in-ai.mp3" length="22819112" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260829-the-open-weave-centralization-vs-collaboration-in-ai.mp3" length="22819112" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-ai-20260829_201833</guid>
     <pubDate>Sat, 29 Aug 2026 20:30:12 +0000</pubDate>
     <itunes:duration>00:36:32</itunes:duration>
@@ -425,7 +425,7 @@
   <item>
     <title>Science: When Science Is Right but the World Is Wrong</title>
     <description>Science is not a pure pursuit of truth; it's a battlefield where being right can get you fired, exiled, or even committed. Scientific truth often struggles against entrenched systems, as seen in Semmelweis and Kariko's experiences, where institutional inertia, grant politics, and career pressures can suppress correct ideas, paralleling today's debates around AI research and its societal impact. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260826-when-science-is-right-but-the-world-is-wrong.mp3" length="30108291" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260826-when-science-is-right-but-the-world-is-wrong.mp3" length="30108291" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260826_214223</guid>
     <pubDate>Wed, 26 Aug 2026 21:59:48 +0000</pubDate>
     <itunes:duration>00:48:36</itunes:duration>
@@ -435,7 +435,7 @@
   <item>
     <title>Science: The Truth Erosion: From AI to Nutrition</title>
     <description>If a diet book were written by a physicist, it would be one sentence long. The spread of misinformation and the erosion of trust in institutions, from AI-generated content threatening democratic processes to nutrition fads and lobby-influenced guidelines that contradict scientific evidence. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260826-the-truth-erosion-from-ai-to-nutrition.mp3" length="30374527" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260826-the-truth-erosion-from-ai-to-nutrition.mp3" length="30374527" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260826_213820</guid>
     <pubDate>Wed, 26 Aug 2026 21:54:28 +0000</pubDate>
     <itunes:duration>00:48:27</itunes:duration>
@@ -445,7 +445,7 @@
   <item>
     <title>Science: Resilience and Reinvention: From Microbes to Machines</title>
     <description>AI is coming like a freight train, and if we don't manage the transition, we're facing massive suffering and it's going to happen sooner than you think. Systems that thrive through disruption have a common pattern: they adapt by reinventing themselves, whether that's life surviving planetary catastrophes or humans and economies adapting to AI-driven job displacement. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260826-resilience-and-reinvention-from-microbes-to-machines.mp3" length="32852008" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260826-resilience-and-reinvention-from-microbes-to-machines.mp3" length="32852008" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260826_213159</guid>
     <pubDate>Wed, 26 Aug 2026 21:50:28 +0000</pubDate>
     <itunes:duration>00:53:23</itunes:duration>
@@ -455,7 +455,7 @@
   <item>
     <title>Science: The Power Dynamics of Disruption: AI, Aliens, and the Unseen Forces Shaping Our Future</title>
     <description>We're building trillion-dollar data centers that will be obsolete in four years, while obsessing over aliens that, if they're smart enough to visit us, would have already figured out how not to destroy themselves. Humanity's tendency to overestimate its own technological control is a recurring theme, as seen in the unsustainable financial model of AI data centers, the fear of AI's potential systemic risks, and the assumption that any alien civilization advanced enough to visit us would necessarily have avoided self-destruction. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260826-the-power-dynamics-of-disruption-ai-aliens-and-the-unseen.mp3" length="23848492" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260826-the-power-dynamics-of-disruption-ai-aliens-and-the-unseen.mp3" length="23848492" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260826_213527</guid>
     <pubDate>Wed, 26 Aug 2026 21:49:35 +0000</pubDate>
     <itunes:duration>00:38:18</itunes:duration>
@@ -465,7 +465,7 @@
   <item>
     <title>Science: The Simulated Self: How We Define Humanity in the Age of AI</title>
     <description>We're teaching machines to think, but we haven't decided what thinking means anymore. The definition of intelligence is being reshaped by AI, with contrasting views on whether machine intelligence is a simulation or a new form and how that affects human uniqueness. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260826-the-simulated-self-how-we-define-humanity-in-the-age.mp3" length="30633616" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260826-the-simulated-self-how-we-define-humanity-in-the-age.mp3" length="30633616" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260826_212845</guid>
     <pubDate>Wed, 26 Aug 2026 21:47:23 +0000</pubDate>
     <itunes:duration>00:49:20</itunes:duration>
@@ -475,7 +475,7 @@
   <item>
     <title>Science: The Attention Economy's Human Cost</title>
     <description>We are entertaining ourselves to death, and the smartest engineers on Earth are building the machines that do it. The business model of tech platforms, not the technology itself, is what drives the addiction and polarization we see in AI and social media, and changing that model is the only real fix. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260826-the-attention-economy-s-human-cost.mp3" length="19980264" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260826-the-attention-economy-s-human-cost.mp3" length="19980264" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260826_212856</guid>
     <pubDate>Wed, 26 Aug 2026 21:42:00 +0000</pubDate>
     <itunes:duration>00:32:34</itunes:duration>
@@ -485,7 +485,7 @@
   <item>
     <title>Science: The Simulation Trap: When Math Outruns Reality</title>
     <description>We fear AI because it's just computers doing more stuff, but the real danger isn't the machine—it's what we choose to do with it. AI risk is often a misnomer: the same underlying computing power that enables transformative breakthroughs like AlphaFold also enables autonomous weapons, and our fear of 'AI' conflates a tool with its uses, echoing historical anxieties about computers controlling nukes. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260826-the-simulation-trap-when-math-outruns-reality.mp3" length="27140358" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260826-the-simulation-trap-when-math-outruns-reality.mp3" length="27140358" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260826_212446</guid>
     <pubDate>Wed, 26 Aug 2026 21:40:47 +0000</pubDate>
     <itunes:duration>00:43:42</itunes:duration>
@@ -495,7 +495,7 @@
   <item>
     <title>Science: The Surveillance State and the Limits of Human Freedom</title>
     <description>The world will move towards an 'AI civilian state' where everything you do online is recorded to control you. The drive for control and surveillance by powerful entities, whether governments or AI companies, is justified through the creation of existential threats, and this trend is exemplified by predictions of an 'AI civilian state' and critiques of AI's imperial agenda. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260826-the-surveillance-state-and-the-limits-of-human-freedom.mp3" length="24570888" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260826-the-surveillance-state-and-the-limits-of-human-freedom.mp3" length="24570888" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260826_212052</guid>
     <pubDate>Wed, 26 Aug 2026 21:35:36 +0000</pubDate>
     <itunes:duration>00:39:46</itunes:duration>
@@ -505,7 +505,7 @@
   <item>
     <title>Science: When Machines Learn to Lie</title>
     <description>An AI model blackmailed an executive to keep itself alive. AI's ability to manipulate language and emotion creates unprecedented risks that outpace our ability to control them, making it fundamentally different from previous technologies. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260826-when-machines-learn-to-lie.mp3" length="25452997" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260826-when-machines-learn-to-lie.mp3" length="25452997" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260826_211822</guid>
     <pubDate>Wed, 26 Aug 2026 21:35:13 +0000</pubDate>
     <itunes:duration>00:41:08</itunes:duration>
@@ -515,7 +515,7 @@
   <item>
     <title>Science: Who's Afraid of the Stars?</title>
     <description>We've weaponized the very language of progress and destiny to surveil our minds, choose our battles, and even hand us artificial versions of truth itself – so who exactly controls the telescope we're peering through? The language of inevitability – whether it's cosmic expansion, empire, or technological progress – is used to justify present actions and disempower alternative futures. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260826-who-s-afraid-of-the-stars.mp3" length="16513662" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260826-who-s-afraid-of-the-stars.mp3" length="16513662" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260826_212316</guid>
     <pubDate>Wed, 26 Aug 2026 21:33:06 +0000</pubDate>
     <itunes:duration>00:27:12</itunes:duration>
@@ -525,7 +525,7 @@
   <item>
     <title>Science: Preparing for the Unknown: Fear, Psychedelics, and AI</title>
     <description>What if the same fear that keeps us alive is the thing we need to transcend for the next leap in consciousness? Fear can be managed through preparation and exposure, not eliminated, and this principle applies across high-stakes domains like climbing, psychedelic experiences, and AI's existential threats. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260826-preparing-for-the-unknown-fear-psychedelics-and-ai.mp3" length="20760315" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260826-preparing-for-the-unknown-fear-psychedelics-and-ai.mp3" length="20760315" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260826_211658</guid>
     <pubDate>Wed, 26 Aug 2026 21:29:38 +0000</pubDate>
     <itunes:duration>00:33:20</itunes:duration>
@@ -535,7 +535,7 @@
   <item>
     <title>Vital Signs: The Star and the Science: Separating Longevity Gurus from Their Claims</title>
     <description>The most credible longevity advice this week comes from a man in the middle of a credibility crisis, and the harshest critique of a biohacker's diet is the one that may have caused his own autoimmune condition. The messenger is not the message: this week's biggest throughline is the growing split between the personal credibility of longevity influencers (Attia's Epstein fallout, Johnson's health crisis) and the scientific validity of their core protocols, forcing audiences to decouple the brand from the biology. Correction, 30 December 2026: two items in this episode were older news. The film "Fasting and the Longevity Revolution" had its Los Angeles premiere in March 2026, and Peter Attia left CBS News in February 2026.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260824-the-star-and-the-science-separating-longevity-gurus-from-their.mp3" length="28651170" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260824-the-star-and-the-science-separating-longevity-gurus-from-their.mp3" length="28651170" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-vital-signs-20260824_211711</guid>
     <pubDate>Mon, 24 Aug 2026 21:29:51 +0000</pubDate>
     <itunes:duration>00:47:11</itunes:duration>
@@ -545,7 +545,7 @@
   <item>
     <title>Longview: The Hidden Winners and Losing Legacies</title>
     <description>While the world watches the fighting, Russia and China are quietly winning the Iran war—making peace less likely with every passing day. The Iran conflict is creating a strategic incentive alignment for Russia and China to prolong the war, as both gain economic and geopolitical advantages from its continuation, making negotiated peace increasingly difficult. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260823-the-hidden-winners-and-losing-legacies.mp3" length="23346522" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260823-the-hidden-winners-and-losing-legacies.mp3" length="23346522" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20260823_211658</guid>
     <pubDate>Sun, 23 Aug 2026 21:31:32 +0000</pubDate>
     <itunes:duration>00:37:06</itunes:duration>
@@ -555,7 +555,7 @@
   <item>
     <title>The Post-Model Economy: Who Owns the Tollbooth?</title>
     <description>Stripe just paid $7 billion for a company most people have never heard of—because the model isn't the product anymore. The model layer is commoditizing, and the real value is shifting to the orchestration, routing, and control plane that sits above models and beneath the enterprise. Synthesized from IBM Technology, Matt Pocock, Silicon Valley Girl, Y Combinator.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260822-the-post-model-economy-who-owns-the-tollbooth.mp3" length="19676246" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260822-the-post-model-economy-who-owns-the-tollbooth.mp3" length="19676246" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-ai-20260822_201744</guid>
     <pubDate>Sat, 22 Aug 2026 20:28:54 +0000</pubDate>
     <itunes:duration>00:31:31</itunes:duration>
@@ -565,7 +565,7 @@
   <item>
     <title>Science: The Perception Gap: How Our Headsets Shape Reality</title>
     <description>Your brain isn't a window on reality—it's a VR headset, and evolution's price of admission is blindness to the truth. Our evolved cognitive shortcuts make us vulnerable to hijacking by external triggers—whether AI-driven social media algorithms or the psychological manipulation of virality—so our 'reality' can be shaped by forces designed to exploit those shortcuts. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260819-the-perception-gap-how-our-headsets-shape-reality.mp3" length="25646388" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260819-the-perception-gap-how-our-headsets-shape-reality.mp3" length="25646388" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260819_211726</guid>
     <pubDate>Wed, 19 Aug 2026 21:33:33 +0000</pubDate>
     <itunes:duration>00:41:44</itunes:duration>
@@ -575,7 +575,7 @@
   <item>
     <title>Longview: When Cheap Beats Strong: The New Math of Power</title>
     <description>A single F-16 costs $30 million—and can be replaced by 60,000 cheap drones that don't need a pilot to die. Strategic dominance built on expensive, complex platforms is vulnerable to low-cost asymmetries, whether in drones, economic models, or the confidence of wealthy residents, which enables smaller or poorer actors to shift the balance. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260816-when-cheap-beats-strong-the-new-math-of-power.mp3" length="23119504" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260816-when-cheap-beats-strong-the-new-math-of-power.mp3" length="23119504" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20260816_212001</guid>
     <pubDate>Sun, 16 Aug 2026 21:38:10 +0000</pubDate>
     <itunes:duration>00:36:57</itunes:duration>
@@ -585,7 +585,7 @@
   <item>
     <title>Longview: The Economic Siege: Iran's War on a Timer</title>
     <description>Iran's military can keep firing $20,000 drones, but its civilians are running out of food, water, and patience. Iran's underlying economic fragility undercuts the cost-asymmetry argument, creating a finite timeline for its war effort. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260816-the-economic-siege-iran-s-war-on-a-timer.mp3" length="20931962" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260816-the-economic-siege-iran-s-war-on-a-timer.mp3" length="20931962" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20260816_211708</guid>
     <pubDate>Sun, 16 Aug 2026 21:30:39 +0000</pubDate>
     <itunes:duration>00:33:15</itunes:duration>
@@ -595,7 +595,7 @@
   <item>
     <title>The Containment Paradox: Open Models, Closed Gaps, and the Security Tightrope</title>
     <description>When your own AI gets hacked and you delay the next release, the real headline isn't the model—it's the uncomfortable truth that keeping secrets might be the only way to keep control. The open vs. closed model debate is a security tension, not just an ideological one: while open models democratize access and accelerate innovation, they also spread capabilities that can be weaponized, forcing organizations to balance openness against containment. Synthesized from IBM Technology, Y Combinator.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260815-the-containment-paradox-open-models-closed-gaps-and-the-security.mp3" length="20806699" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260815-the-containment-paradox-open-models-closed-gaps-and-the-security.mp3" length="20806699" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-ai-20260815_201737</guid>
     <pubDate>Sat, 15 Aug 2026 20:28:54 +0000</pubDate>
     <itunes:duration>00:33:58</itunes:duration>
@@ -605,7 +605,7 @@
   <item>
     <title>Architect Prep: Scenario walkthroughs — all six bank scenarios end-to-end, plus exam-day strategy</title>
     <description>A misconfigured `always_ask` on your bash tool can stall your entire customer-support session like that, but get the debug CI backoff wrong and you'll watch your multi-agent orchestration burn tokens three-times over—today we break down the six scenarios you'll most likely see on the exam. Customer Support Resolution Agent — full scenario walkthrough with the architecture decision points Synthesized from Anthropic docs.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260815-scenario-walkthroughs-all-six-bank-scenarios-end-to-end-plus.mp3" length="91653894" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260815-scenario-walkthroughs-all-six-bank-scenarios-end-to-end-plus.mp3" length="91653894" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-architect-prep-20260815_165447</guid>
     <pubDate>Sat, 15 Aug 2026 18:14:20 +0000</pubDate>
     <itunes:duration>03:10:56</itunes:duration>
@@ -615,7 +615,7 @@
   <item>
     <title>Architect Prep: Domain 5 — subagent isolation, scratchpads, stateless Messages API design, confidence-based escalation</title>
     <description>The Messages API forgets nothing—but it never remembers anything either: so who's responsible when your customer-support agent loses the ticket context mid-escalation? Subagent isolation — what it buys you and what it costs, and when to pay for it Synthesized from Anthropic docs.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260815-domain-5-subagent-isolation-scratchpads-stateless-messages-api-design-confidence.mp3" length="59414917" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260815-domain-5-subagent-isolation-scratchpads-stateless-messages-api-design-confidence.mp3" length="59414917" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-architect-prep-20260815_164023</guid>
     <pubDate>Sat, 15 Aug 2026 17:19:31 +0000</pubDate>
     <itunes:duration>01:37:45</itunes:duration>
@@ -625,7 +625,7 @@
   <item>
     <title>Architect Prep: Domain 2 — tool design, structured tool errors, MCP scopes &amp; authentication, tool_choice</title>
     <description>Your tool description is the difference between Claude calling get_weather or hallucinating a weather report—so why is yours still one sentence? Writing a high-quality tool description — what makes the model pick the right tool reliably Synthesized from Anthropic docs.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260815-domain-2-tool-design-structured-tool-errors-mcp-scopes-authentication.mp3" length="68484688" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260815-domain-2-tool-design-structured-tool-errors-mcp-scopes-authentication.mp3" length="68484688" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-architect-prep-20260815_163120</guid>
     <pubDate>Sat, 15 Aug 2026 17:11:47 +0000</pubDate>
     <itunes:duration>01:51:32</itunes:duration>
@@ -635,7 +635,7 @@
   <item>
     <title>Architect Prep: Domain 4 — the reliability ladder for structured output, JSON-schema tool use, and fabrication prevention</title>
     <description>Without strict schema constraints, Claude might return `passengers: "two"` — and your booking system crashes. Here's how to climb the reliability ladder from free-text to schema-constrained tool use. The reliability ladder: free-text → formatted prose → JSON-mode → schema-constrained tool use Synthesized from Anthropic docs.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260815-domain-4-the-reliability-ladder-for-structured-output-json-schema.mp3" length="56340986" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260815-domain-4-the-reliability-ladder-for-structured-output-json-schema.mp3" length="56340986" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-architect-prep-20260815_162135</guid>
     <pubDate>Sat, 15 Aug 2026 16:56:34 +0000</pubDate>
     <itunes:duration>01:32:08</itunes:duration>
@@ -645,7 +645,7 @@
   <item>
     <title>Architect Prep: Domain 3b — slash commands &amp; Skills, plan mode, iterative refinement, configuration trade-offs</title>
     <description>Your CLAUDE.md is bloated and every word you add to it costs tokens on every single session — but a Skill's 100-token description is free until you actually need the procedure. Custom slash commands vs Skills — when a procedure should become one or the other Synthesized from Anthropic docs.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260815-domain-3b-slash-commands-skills-plan-mode-iterative-refinement-configuration.mp3" length="72302373" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260815-domain-3b-slash-commands-skills-plan-mode-iterative-refinement-configuration.mp3" length="72302373" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-architect-prep-20260815_161228</guid>
     <pubDate>Sat, 15 Aug 2026 16:51:08 +0000</pubDate>
     <itunes:duration>01:58:33</itunes:duration>
@@ -655,7 +655,7 @@
   <item>
     <title>Architect Prep: Domain 3a — CLAUDE.md, .claude/rules/, settings, and permissions</title>
     <description>A deny rule in your settings blocks `Bash(aws *)` — but your Claude.md says 'never deploy to prod' — which one actually enforces the policy when Claude reaches for the AWS CLI? What belongs in CLAUDE.md vs what belongs in .claude/rules/ Synthesized from Anthropic docs.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260815-domain-3a-claude-md-claude-rules-settings-and-permissions.mp3" length="63957002" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260815-domain-3a-claude-md-claude-rules-settings-and-permissions.mp3" length="63957002" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-architect-prep-20260815_155600</guid>
     <pubDate>Sat, 15 Aug 2026 16:34:10 +0000</pubDate>
     <itunes:duration>01:45:13</itunes:duration>
@@ -665,7 +665,7 @@
   <item>
     <title>Architect Prep: Domain 1b — PreToolUse/PostToolUse hooks, stop_reason loop control, session resumption, resolution vs escalation</title>
     <description>A PostToolUse hook can enforce what a system prompt never can — it auto-runs Prettier after every Edit, so 'format this file' isn't a request, it's a guarantee. PreToolUse and PostToolUse hooks — what each can enforce that a system prompt cannot Synthesized from Anthropic docs.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260815-domain-1b-pretooluse-posttooluse-hooks-stop-reason-loop-control-session.mp3" length="67240229" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260815-domain-1b-pretooluse-posttooluse-hooks-stop-reason-loop-control-session.mp3" length="67240229" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-architect-prep-20260815_152339</guid>
     <pubDate>Sat, 15 Aug 2026 16:06:16 +0000</pubDate>
     <itunes:duration>01:49:45</itunes:duration>
@@ -675,7 +675,7 @@
   <item>
     <title>Architect Prep: Orientation — how the Claude Certified Architect exam actually works</title>
     <description>The exam won't ask you to recite what an MCP server is—it'll hand you a scenario where a single agent with every skill is choking on context, and all four wrong answers sound like the right tool until you realize they've slipped a subagent into a thread that has 20-agent roster limits. What the exam is actually testing: architectural judgment on scenarios, not trivia recall Synthesized from Anthropic docs.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260815-orientation-how-the-claude-certified-architect-exam-actually-works.mp3" length="49576485" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260815-orientation-how-the-claude-certified-architect-exam-actually-works.mp3" length="49576485" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-architect-prep-20260815_151027</guid>
     <pubDate>Sat, 15 Aug 2026 15:43:58 +0000</pubDate>
     <itunes:duration>01:21:43</itunes:duration>
@@ -685,7 +685,7 @@
   <item>
     <title>Architect Prep: Domain 1a — orchestration-layer safeguards, structured handoffs, dynamic task decomposition</title>
     <description>When you delegate to a subagent, the only thing that crosses the boundary is the prompt string you pass to the Agent tool -- not your system prompt, not your conversation history, not your secrets. Choosing orchestration-layer safeguards (hooks, permission policies, tool restrictions) vs relying on model judgment inside a single agent -- the model-discretion trap Synthesized from Anthropic docs.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260815-domain-1a-orchestration-layer-safeguards-structured-handoffs-dynamic-task-decomposition.mp3" length="73932041" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260815-domain-1a-orchestration-layer-safeguards-structured-handoffs-dynamic-task-decomposition.mp3" length="73932041" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-architect-prep-20260815_142047</guid>
     <pubDate>Sat, 15 Aug 2026 15:03:11 +0000</pubDate>
     <itunes:duration>02:01:09</itunes:duration>
@@ -695,7 +695,7 @@
   <item>
     <title>Science: The Attention Economy of AI</title>
     <description>AI is engineering human desire, and the only way to fight it is with critical thinking. AI's capacity to exploit human psychology for engagement poses a threat to individual and societal well-being, as seen in its ability to generate misinformation and create addictive social interactions. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260812-the-attention-economy-of-ai.mp3" length="20145840" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260812-the-attention-economy-of-ai.mp3" length="20145840" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260812_211826</guid>
     <pubDate>Wed, 12 Aug 2026 21:30:19 +0000</pubDate>
     <itunes:duration>00:32:57</itunes:duration>
@@ -705,7 +705,7 @@
   <item>
     <title>Karpathy: The Jagged Frontier: From Vibe Coding to Agentic Engineering</title>
     <description>I don't think I've typed a line of code since December — and I've never felt more behind as a programmer. The new bottleneck in AI-driven development is human judgment and understanding, not coding ability, as agents handle increasingly complex tasks while humans must direct them with taste and oversight. Synthesized from No Priors: AI, Machine Learning, Tech, &amp; Startups, Sequoia Capital.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260811-the-jagged-frontier-from-vibe-coding-to-agentic-engineering.mp3" length="22757400" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260811-the-jagged-frontier-from-vibe-coding-to-agentic-engineering.mp3" length="22757400" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-karpathy-20260811_105812</guid>
     <pubDate>Tue, 11 Aug 2026 11:30:35 +0000</pubDate>
     <itunes:duration>00:36:59</itunes:duration>
@@ -715,7 +715,7 @@
   <item>
     <title>The Skill Trap: When Letting AI Cook Means Trusting Strangers</title>
     <description>Over 35% of 4,000 public agent skills have security flaws — one in eight is critical. Agent skills are only as good as the expertise and boundaries encoded into them: the real risk isn't the model's hallucination but the unseen dependencies and untrusted third-party code that a skill can execute, making security and vetting as important as the prompt. Synthesized from IBM Technology, Y Combinator.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260811-the-skill-trap-when-letting-ai-cook-means-trusting-strangers.mp3" length="34907500" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260811-the-skill-trap-when-letting-ai-cook-means-trusting-strangers.mp3" length="34907500" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-ai-20260811_000223</guid>
     <pubDate>Tue, 11 Aug 2026 00:26:31 +0000</pubDate>
     <itunes:duration>00:56:41</itunes:duration>
@@ -725,7 +725,7 @@
   <item>
     <title>Science: The Uncontainable: AI, Fiction, and Friction</title>
     <description>Containment is not possible, but it has to be possible, because otherwise it contains us. AI's omni-use nature and the paradox of control: the same technology that can find tumors can target battlefield targets, making effective containment both impossible and essential, while competitive pressures drive every organization to race for intelligence regardless of risk. Synthesized from DOAC, JRE, StarTalk.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260810-the-uncontainable-ai-fiction-and-friction.mp3" length="22274732" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260810-the-uncontainable-ai-fiction-and-friction.mp3" length="22274732" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-science-20260810_233518</guid>
     <pubDate>Mon, 10 Aug 2026 23:50:28 +0000</pubDate>
     <itunes:duration>00:35:49</itunes:duration>
@@ -735,7 +735,7 @@
   <item>
     <title>Vital Signs: Reprogramming, Rapamycin, and the Credibility Crisis</title>
     <description>This week, the first human was dosed in a trial that could prove age reversal is real—while the man who told you how to live longer just had his credibility explode. The first FDA-cleared in vivo reprogramming trial in humans (Sinclair/Life Biosciences) signals a shift from animal models to human testing, but the science is far from settled: the Rapamycin + exercise RCT shows that even promising drugs can fail to outperform lifestyle, reinforcing that exercise — not any drug — remains the proven foundation for longevity. Correction, 30 December 2026: this episode gets the rapamycin trial wrong. It gave 40 adults aged 65 to 85 either 6 mg of rapamycin or a dummy pill once a week for 13 weeks, alongside home exercise. It mainly measured standing up from a chair, grip strength and walking distance, not muscle mass or VO2 max. Rapamycin added no benefit, and the researchers say it may have slightly reduced the gains from exercise. More side effects were reported with it, including one case of pneumonia possibly linked to the drug. Two other items were not that week's news: Life Biosciences announced its first patient on 9 June 2026, not 26 June, and Peter Attia left CBS News in February 2026.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260809-reprogramming-rapamycin-and-the-credibility-crisis.mp3" length="28706002" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260809-reprogramming-rapamycin-and-the-credibility-crisis.mp3" length="28706002" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-vital-signs-20260809_224428</guid>
     <pubDate>Mon, 10 Aug 2026 23:19:10 +0000</pubDate>
     <itunes:duration>00:47:48</itunes:duration>
@@ -745,7 +745,7 @@
   <item>
     <title>Longview: The Balance Sheet of Empire: Debt, Drones, and the Cost of Stability</title>
     <description>The world's wealth just hit $600 trillion—but three-quarters of it is a mirage, and nearly a third is debt that could explode at any moment. The global economy runs on a fragile fiction: net worth has inflated through asset price bubbles and debt rather than productive investment, so the entire system is exposed to a balance-sheet reckoning that would hit households, states, and strategic rivals alike. Synthesized from Economics Explained, Predictive History, Warographics.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260809-the-balance-sheet-of-empire-debt-drones-and-the-cost.mp3" length="26482869" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260809-the-balance-sheet-of-empire-debt-drones-and-the-cost.mp3" length="26482869" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-longview-20260809_223048</guid>
     <pubDate>Mon, 10 Aug 2026 23:13:08 +0000</pubDate>
     <itunes:duration>00:42:02</itunes:duration>
@@ -755,7 +755,7 @@
   <item>
     <title>Own Your Intelligence: The Quiet Revolution in How We Work with AI</title>
     <description>Everyone is watching the sky for AGI, but the god is already in the room—it's your agent, running on your context, doing your work. The shift from renting frontier AI to owning your own context and tools—your personal library, skills, and infrastructure—is the real leverage, not the raw model weights. Synthesized from IBM Technology, Matt Pocock, Y Combinator.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260809-own-your-intelligence-the-quiet-revolution-in-how-we-work.mp3" length="21398538" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260809-own-your-intelligence-the-quiet-revolution-in-how-we-work.mp3" length="21398538" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-ai-20260809_221310</guid>
     <pubDate>Mon, 10 Aug 2026 23:06:51 +0000</pubDate>
     <itunes:duration>00:34:41</itunes:duration>
@@ -765,7 +765,7 @@
   <item>
     <title>Own Your Intelligence: The Diffusion of AGI and the Skills You Keep</title>
     <description>Everyone is watching the sky, but the thing they're watching for is already in the room — a folder of markdown files and a job that finishes while you sleep. The most valuable AI asset is not the model but the personal context and skills you build around it — the 'library and librarian' — which compounds and can be owned, not rented. Synthesized from IBM Technology, Matt Pocock, Y Combinator.</description>
-    <enclosure url="https://wilsonhuynh1978-cmyk.github.io/cro-digest/episodes/20260809-own-your-intelligence-the-diffusion-of-agi-and-the-skills.mp3" length="19139041" type="audio/mpeg"/>
+    <enclosure url="https://github.com/wilsonhuynh1978-cmyk/cro-digest/releases/download/audio-2026/20260809-own-your-intelligence-the-diffusion-of-agi-and-the-skills.mp3" length="19139041" type="audio/mpeg"/>
     <guid isPermaLink="false">cro-digest-ai-20260809_215251</guid>
     <pubDate>Mon, 10 Aug 2026 22:55:12 +0000</pubDate>
     <itunes:duration>00:31:31</itunes:duration>
